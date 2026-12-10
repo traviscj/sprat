@@ -22,7 +22,7 @@
     "vitest": "^3.2.0"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true
